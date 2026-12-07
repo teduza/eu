@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://sarkisian.eu.cc/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian.eu.cc/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian.eu.cc/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian.eu.cc/" />
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/sarkisian-eu-logo.png</image:loc>
+      <image:title>Sarkisian for EU Initiative Official Crest</image:title>
+      <image:caption>Official European emblem of Sarkisian for EU Initiative in Brussels</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/aleksandr-sarkisian.jpg</image:loc>
+      <image:title>Aleksandr Sarkisian — Founder &amp; Principal Systems Architect</image:title>
+      <image:caption>Official portrait of Aleksandr Sarkisian, Founder of Sarkisian for EU Initiative</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/partners/mars-companion-logo.png</image:loc>
+      <image:title>M.A.R.S. COMPANION LLC Emblem</image:title>
+      <image:caption>Official emblem of M.A.R.S. COMPANION LLC engineering partner</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/partners/sarkisian-inc-logo.png</image:loc>
+      <image:title>Sarkisian Inc. Engraved Emblem</image:title>
+      <image:caption>Official engraved emblem of Sarkisian Inc.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sarkisian.eu.cc/founder/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian.eu.cc/founder/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian.eu.cc/ru/founder/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian.eu.cc/founder/" />
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/aleksandr-sarkisian.jpg</image:loc>
+      <image:title>Aleksandr Sarkisian — Founder &amp; Principal Systems Architect</image:title>
+      <image:caption>Studio portrait of Aleksandr Sarkisian, Founder of Sarkisian for EU Initiative</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/sarkisian-eu-logo.png</image:loc>
+      <image:title>Sarkisian for EU Initiative Official Crest</image:title>
+      <image:caption>Official European emblem of Sarkisian for EU Initiative</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sarkisian.eu.cc/contact/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian.eu.cc/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian.eu.cc/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian.eu.cc/contact/" />
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/sarkisian-eu-logo.png</image:loc>
+      <image:title>Sarkisian for EU Initiative Official Crest</image:title>
+      <image:caption>Official European emblem of Sarkisian for EU Initiative</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sarkisian.eu.cc/ru/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian.eu.cc/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian.eu.cc/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian.eu.cc/" />
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/ru/sarkisian-eu-logo.png</image:loc>
+      <image:title>Официальный герб Sarkisian for EU Initiative</image:title>
+      <image:caption>Официальная европейская эмблема исследовательской инициативы Sarkisian for EU Initiative</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/ru/sarkisian-aleksandr-davidovich.jpg</image:loc>
+      <image:title>Саркисян Александр Давидович — основатель и главный системный архитектор</image:title>
+      <image:caption>Официальный портрет Александра Давидовича Саркисяна, основателя Sarkisian for EU Initiative</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/partners/mars-companion-logo.png</image:loc>
+      <image:title>Эмблема M.A.R.S. COMPANION LLC</image:title>
+      <image:caption>Официальный знак инженерной компании M.A.R.S. COMPANION LLC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/partners/sarkisian-inc-logo.png</image:loc>
+      <image:title>Эмблема Sarkisian Inc.</image:title>
+      <image:caption>Официальная эмблема технологической корпорации Sarkisian Inc.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sarkisian.eu.cc/ru/founder/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian.eu.cc/founder/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian.eu.cc/ru/founder/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian.eu.cc/founder/" />
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/ru/sarkisian-aleksandr-davidovich.jpg</image:loc>
+      <image:title>Саркисян Александр Давидович — основатель и главный системный архитектор</image:title>
+      <image:caption>Официальный портрет Саркисяна Александра Давидовича</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/ru/sarkisian-eu-logo.png</image:loc>
+      <image:title>Официальный герб Sarkisian for EU Initiative</image:title>
+      <image:caption>Официальная эмблема Sarkisian for EU Initiative</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sarkisian.eu.cc/ru/contact/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian.eu.cc/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian.eu.cc/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian.eu.cc/contact/" />
+    <image:image>
+      <image:loc>https://sarkisian.eu.cc/ru/sarkisian-eu-logo.png</image:loc>
+      <image:title>Официальный герб Sarkisian for EU Initiative</image:title>
+      <image:caption>Официальная эмблема Sarkisian for EU Initiative</image:caption>
+    </image:image>
+  </url>
+</urlset>

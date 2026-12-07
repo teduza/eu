@@ -1,0 +1,6 @@
+{
+  "name": "Sarkisian for EU Initiative",
+  "description": "Independent European R&D Initiative solving Europe's AI sovereignty bottleneck through offline-first, cryptographically protected edge intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
