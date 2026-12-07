@@ -203,7 +203,9 @@ test('Image Sitemap, Instagram links, JSON-LD ImageObjects, hidden EN/RU toggle,
   for (const relPath of htmlPaths) {
     const html = fs.readFileSync(path.join(ROOT_DIR, relPath), 'utf8');
     assert.equal(html.includes('favicon.svg'), false, `Deleted SVG favicon referenced in ${relPath}`);
-    assert.equal(html.includes('sarkisian-eu-logo.png'), true, `Missing PNG crest icon in ${relPath}`);
+    assert.equal(html.includes('favicon.ico'), true, `Missing favicon.ico in ${relPath}`);
+    assert.equal(html.includes('favicon-32x32.png'), true, `Missing 32x32 PNG favicon in ${relPath}`);
+    assert.equal(html.includes('sarkisian-eu-logo.png'), true, `Missing PNG crest reference in ${relPath}`);
     assert.equal(html.includes('application/ld+json'), true, `Missing JSON-LD in ${relPath}`);
     assert.equal(html.includes('ImageObject'), true, `Missing ImageObject schema in ${relPath}`);
     assert.equal(html.includes('primaryImageOfPage'), true, `Missing primaryImageOfPage in ${relPath}`);
@@ -218,6 +220,8 @@ test('Image Sitemap, Instagram links, JSON-LD ImageObjects, hidden EN/RU toggle,
       `Missing foundingDate 2026-12-07 in ${relPath}`
     );
   }
+  assert.equal(fs.existsSync(path.join(ROOT_DIR, 'public/favicon.ico')), true);
+  assert.equal(fs.existsSync(path.join(ROOT_DIR, 'public/favicon-32x32.png')), true);
 
   for (const founderHtmlPath of ['founder/index.html', 'ru/founder/index.html']) {
     const founderHtml = fs.readFileSync(path.join(ROOT_DIR, founderHtmlPath), 'utf8');
